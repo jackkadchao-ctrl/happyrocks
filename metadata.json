@@ -1,0 +1,6 @@
+{
+  "name": "Plainstone",
+  "description": "Ordinary rocks put in boxes with simple rock care instructions, exclusively at Talamban Christian School in Cebu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
